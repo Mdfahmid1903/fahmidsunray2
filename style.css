@@ -4,6 +4,9 @@
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
 }
+html{
+    scroll-behavior: smooth;
+}
 :root {
   --orange: #ff931e;
   --black: #111111;
@@ -22,6 +25,12 @@
 /* navbar */
 nav{   
     width: 100%;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background-color:rgba(255, 255, 255, 0.75);
+    box-shadow: var(--shadow);
 }
 
 nav .container{
@@ -32,7 +41,7 @@ justify-content: space-between;
 max-width: var(--max-width);
 width: 100%;
 margin: 0 auto;
-padding: 0 20px 40px;
+padding: 0 20px 10px;
 } 
 
 nav .options{
@@ -82,6 +91,7 @@ nav img{
 /* main text1 */
 .main-text1{
     width: 100%;
+    margin-top: var(--section-gap);
 }
 .main-text1 .container{
     max-width: var(--max-width);
@@ -360,7 +370,15 @@ margin-bottom: 30px;}
     font-size: 0.9rem;
     display: flex;
     flex-direction: column;
+     transition: var(--transition);
+    cursor: pointer;
 }
+
+.box:hover {
+    transform: translateY(-8px);
+    
+}
+
 .box img{
     aspect-ratio: 5/2;
     object-fit: contain;
