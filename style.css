@@ -277,7 +277,7 @@ margin-bottom: 30px;}
     margin-top: var(--section-gap);
   
     background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
-    url("/pics/playing.jpg");
+    url("pics/playing.jpg");
     background-size: cover;
     background-position: top;
     background-attachment: fixed;
@@ -389,6 +389,7 @@ margin-bottom: 30px;}
     grid-template-columns: 1fr 1fr;
 }
 
+form
 .form .information{
     display: flex;
     flex-direction: column;
@@ -517,21 +518,113 @@ footer .lower::before{
     margin: 20px 0 10px 0;
 }
 @media(max-width: 768px) {
-    .boxes{
+    
+    :root{
+        --section-gap: 40px;
+    }
+
+    nav .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    nav img{
+        width: 80px;
+        object-fit: contain;
+    }
+
+ .main-text1 .container,
+    .main-text2 .container,
+    .main-text3 .container,
+    .main-text4 .container,
+    .pic2 .container,
+    .main-text5 .container,
+    .form .container,
+    footer .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+     .main-text1 .container,
+    .main-text2 .container,
+    .main-text3 .container,
+    .main-text4 .container,
+    .form .container {
         grid-template-columns: 1fr;
+        gap: 30px;
     }
-    footer .upper{
-        grid-template-columns: 1fr 1fr;
+
+     .main-text3 .container,
+    .main-text4 .container,
+    .pic2 .container,
+    .main-text5 .container { 
+        padding: 60px 20px; 
     }
-.main-text1 .container, .main-text2 .container, .main-text3 .container, .main-text4 .container{
-    grid-template-columns: 1fr;
-}
+
+     .main-text1 h1 { font-size: 2.5rem; }
+
+    .main-text2 h2,
+    .main-text3 h2,
+    .main-text4 h2,
+    .pic2 h2,
+    .main-text5 h2 { font-size: 1.8rem; }
+    .main-text2 .heading h2 { font-size: 2rem; }
+    
+    .boxes {
+        grid-template-columns: 1fr 1fr;   
+    }
+
+   pic2 {
+        background-attachment: scroll;
+    }
 
 .form .container{
     grid-template-columns: 1fr;
 }
-.form .information{
-    width: 100%;
+
+footer .upper {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+  
+    footer .about,
+    footer .contact {
+        text-align: center;
+    }
+
 
 }
+
+@media(max-width:1024px){
+    :root{
+        --section-gap: 60px;
+    }
+    .main-text1 h1{
+        font-size: 3rem;
+    }
+    .main-text2 h2{
+        font-size: 2.5rem;
+    }
+    .main-text3 .container, .main-text4 .container{
+        padding: 60px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-text1 h1 { font-size: 2rem; }
+    
+    .boxes {
+        grid-template-columns: 1fr;       /* phone এ single column */
+    }
+    
+    .button1,
+    .button2,
+    .button3 {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .pic1 img {
+        aspect-ratio: 4/3;                /* tall, mobile-friendly */
+    }
 }
